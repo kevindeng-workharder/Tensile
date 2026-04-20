@@ -40,6 +40,8 @@
 
 namespace Tensile
 {
+    // Forward declaration from PlaceholderLibrary.hpp
+    enum class LazyLoadingInit;
 
     /**
      * \ingroup SolutionLibrary

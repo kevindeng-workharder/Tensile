@@ -92,13 +92,13 @@ namespace Tensile
 
     static void set_hip_f8_bias_mode_ieee()
     {
-        hipLaunchKernelGGL(set_hip_f8_bias_mode_bit, dim3(1), dim3(1), 0, 0, false);
+        //hipLaunchKernelGGL(set_hip_f8_bias_mode_bit, dim3(1), dim3(1), 0, 0, false);
         hip_f8_bias_mode_bit_host = false;
     }
 
     static void set_hip_f8_bias_mode_optimal()
     {
-        hipLaunchKernelGGL(set_hip_f8_bias_mode_bit, dim3(1), dim3(1), 0, 0, true);
+        //hipLaunchKernelGGL(set_hip_f8_bias_mode_bit, dim3(1), dim3(1), 0, 0, true);
         hip_f8_bias_mode_bit_host = true;
     }
 

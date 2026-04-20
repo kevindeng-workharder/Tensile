@@ -29,13 +29,9 @@
 
 namespace tensile_hip_f8_impl
 {
-    __host__ inline int clz(uint32_t x)
+    inline int clz(uint32_t x)
     {
         return __builtin_clz(x);
-    }
-    __device__ inline int clz(uint32_t x)
-    {
-        return __clz(x);
     }
 
 //It seems that we don't need this special treatment anymore. But still keep it

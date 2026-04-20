@@ -1,3 +1,4 @@
+#include <algorithm>
 /*******************************************************************************
  *
  * MIT License
@@ -1625,9 +1626,9 @@ namespace Tensile
             }
         }
         if(pAMDGPU->skMaxCUs > 0)
-            skGrid = min(skGrid, pAMDGPU->skMaxCUs);
+            skGrid = std::min(skGrid, (size_t)pAMDGPU->skMaxCUs);
         if(pAMDGPU->skDynamicGrid)
-            skGrid = min(skGrid, tiles);
+            skGrid = std::min(skGrid, tiles);
         if(pAMDGPU->skGridMultiplier > 1)
             skGrid = skGrid * pAMDGPU->skGridMultiplier;
         return skGrid;
